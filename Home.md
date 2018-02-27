@@ -7,7 +7,7 @@ The first screenshot of the game shows the welcome prompt and ask the user to en
 ![](https://github.com/dev306040/Minesweeper/blob/master/ss2.PNG)
 
 Once the coordinates are entered the board will appear for the first time and show you the number of mines in the adjacent area of the coordinates. 
-https://github.com/dev306040/Minesweeper/blob/master/ss3.PNG
+![](https://github.com/dev306040/Minesweeper/blob/master/ss3.PNG)
 
 The next screenshot shows what happens when you hit a mine in a selected coordinate.
-https://github.com/dev306040/Minesweeper/blob/master/ss5.PNG
+![](https://github.com/dev306040/Minesweeper/blob/master/ss5.PNG)
